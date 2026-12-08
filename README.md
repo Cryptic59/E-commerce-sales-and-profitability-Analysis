@@ -9,7 +9,7 @@ An end-to-end data analytics project analyzing ~10,000 retail orders to evaluate
 * **Code Editor:** Visual Studio Code
 
 ## 📊 Dashboard Preview
-![E-Commerce Dashboard](dashboard_preview.png)
+![E-Commerce Dashboard](dashboard_preview.png.png)
 
 ## 🔍 Key Analytical Insights
 1. **Overall Performance:** Generated **$2.30M in total sales** and **$286.40K in net profit** (12.47% profit margin) across **5,009 unique orders**.
